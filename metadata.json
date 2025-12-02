@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster AI Chess",
+  "description": "An elegant, modern chess application featuring a Gemini-powered AI opponent, analysis tools, and extensive customization.",
+  "requestFramePermissions": []
+}
